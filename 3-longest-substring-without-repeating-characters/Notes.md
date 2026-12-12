@@ -1,1 +1,1 @@
-<h2>longest-substring-without-repeating-characters Notes</h2><hr>[ Time taken: 58s ]
+<h2>longest-substring-without-repeating-characters Notes</h2><hr>[ Time taken: 4m 40s ]
